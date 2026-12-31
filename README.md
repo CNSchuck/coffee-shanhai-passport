@@ -7,7 +7,12 @@
 
 固件包已发布到 FoloToy AI Passport 社区（国内站与海外站均已过审），可直接在社区下载刷机。本仓库提供 v5.41 源码。
 
-> 二进制固件包（.bin）请到 FoloToy 社区下载；本仓库只放源码。
+**固件包下载（FoloToy 社区）：**
+
+- 国内站：[咖啡山海：意式手冲一键萃取](https://ai-passport.folotoy.cn/plays/3825/)
+- 海外站：[Coffee ShanHai: One-Tap Espresso & Pour-Over](https://ai-passport.folotoy.com/zh/plays/423/)
+
+> 二进制固件包（.bin）请到上面 FoloToy 社区链接下载；本仓库只放源码。
 
 ## 功能
 
